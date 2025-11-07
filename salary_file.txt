@@ -1,0 +1,7 @@
+Alex Korp,3000
+Nikita Borisenko,2000
+Sitarama Raju,1000
+Maria,invalid_salary
+JustName
+,4000
+Viktor Petrenko,5000
